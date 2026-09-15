@@ -1,0 +1,28 @@
+.block {
+  background: var(--color-primary-50);
+  border-radius: var(--radius-md);
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+.line {
+  min-height: var(--space-4);
+}
+
+.lineTitle {
+  min-height: var(--space-5);
+}
+
+.stack {
+  display: grid;
+  gap: var(--space-3);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
